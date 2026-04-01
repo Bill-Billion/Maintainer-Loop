@@ -1,0 +1,7 @@
+interface:
+  display_name: "Maintainer Loop"
+  short_description: "用复利式方法处理开源仓库维护工作流"
+  default_prompt: "使用 $maintainer-loop 接管当前开源仓库维护任务，按 Plan、Work、Review、Compound 四段执行，并留下可复用的结构化沉淀。"
+
+policy:
+  allow_implicit_invocation: true

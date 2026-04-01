@@ -1,0 +1,24 @@
+{
+  "name": "maintainer-loop",
+  "owner": {
+    "name": "Bill Billion"
+  },
+  "metadata": {
+    "description": "Compound Engineering style maintenance workflow for open source repositories"
+  },
+  "plugins": [
+    {
+      "name": "maintainer-loop",
+      "description": "Issue triage, PR review, docs drift checks, release readiness, and compound knowledge capture",
+      "source": "./",
+      "category": "productivity",
+      "tags": [
+        "maintenance",
+        "open-source",
+        "review",
+        "release",
+        "documentation"
+      ]
+    }
+  ]
+}

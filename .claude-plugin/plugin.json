@@ -1,0 +1,20 @@
+{
+  "name": "maintainer-loop",
+  "description": "Compound Engineering style maintenance skill for open source repositories: issue triage, PR review, docs drift checks, release readiness, and knowledge capture.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bill Billion"
+  },
+  "homepage": "https://github.com/Bill-Billion/Maintainer-Loop",
+  "repository": "https://github.com/Bill-Billion/Maintainer-Loop",
+  "license": "MIT",
+  "keywords": [
+    "maintenance",
+    "open-source",
+    "review",
+    "release",
+    "documentation",
+    "compound-engineering"
+  ],
+  "skills": "./maintainer-loop"
+}
